@@ -2,12 +2,12 @@ import os
 from openai import OpenAI
 
 client = OpenAI(
-    api_key=os.environ["AZURE_OPENAI_API_KEY"],
-    base_url=os.environ["AZURE_OPENAI_BASE_URL"]
+    base_url=os.getenv("LLM_BASE_URL", "http://localhost:11434/v1/"),
+    api_key=os.getenv("LLM_API_KEY", "ollama")
 )
 
 response = client.responses.create(
-    model=os.environ["AZURE_OPENAI_DEPLOYMENT"],
+    model=os.getenv("LLM_MODEL", "qwen2.5:7b"),
     input="Explique en 3 phrases ce qu'est une évaluation de LLM."
 )
 
