@@ -5,5 +5,12 @@
 ## J2/100 - 01/12/2026
 - Fait : requirements.txt, installation testée à neuf
 - Prochaine étape : types, listes et dictionnaires comparés à C#
-## Défi si fini en avance : expliquez pourquoi on versionne requirements.txt mais pas .venv.
+### Défi si fini en avance : expliquez pourquoi on versionne requirements.txt mais pas .venv.
 - requirements.txt permet de recréer toutes les dépendances nécessaires au projet dans venv. D'où la nécessité d'archiver requirements.txt et non venv.
+
+## J3/100 - 02/12/2026
+- Fait : 2/5 exercices
+- Différence marquante avec C# :
+- Bloqué : Exercice 3 - 4 et 5
+- Prochaine étape : terminer les exercices
+- Prochaine étape : fonctions, modules, exceptions
