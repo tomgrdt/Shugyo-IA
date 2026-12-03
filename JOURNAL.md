@@ -14,3 +14,10 @@
 - Bloqué : Exercice 3 - 4 et 5
 - Prochaine étape : terminer les exercices
 - Prochaine étape : fonctions, modules, exceptions
+
+## J4/100 - 03/12/2026
+- Fait : 3/5 exercices
+- Différence marquante avec C# : plus permissif sur la synthaxe. Attention à l'indentation.
+- Bloqué : Exercice 4 et 5
+- Prochaine étape : terminer les exercices
+- Prochaine étape : fonctions, modules, exceptions

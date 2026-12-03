@@ -18,16 +18,15 @@ assert moyenne == 0.68
 print("Exercice 2 OK")
 
 # 3. Le nombre de cas par catégorie
-par_categorie = None
+hashset : set = {}
+for c in cas:
+     nom = c.get("categorie", "")
+     nb = hashset.get(nom)
+     if nb is None:
+          nb = 1
+     else:
+          nb += 1
+     hashset[nom] = nb
+par_categorie = hashset
 assert par_categorie == {"rag": 2, "agents": 2, "securite": 1}
 print("Exercice 3 OK")
-
-# 4. Les tags uniques, par ordre alphabétique
-tags = None
-assert tags == ["droit", "mcp", "owasp", "rgpd"]
-print("Exercice 4 OK")
-
-# 5. Les id triés du meilleur score au moins bon
-classement = None
-assert classement == [1, 4, 5, 3, 2]
-print("Exercice 5 OK")
