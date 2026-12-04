@@ -30,3 +30,27 @@ for c in cas:
 par_categorie = hashset
 assert par_categorie == {"rag": 2, "agents": 2, "securite": 1}
 print("Exercice 3 OK")
+
+# 4. Les tags uniques, par ordre alphabétique
+listTags : list[str] = [x.get("tags", 0) for x in cas]
+eachTags : list[str] = []
+for c in listTags :
+     for t in c :
+          if t not in eachTags:
+            eachTags.append(t)
+tags = sorted(eachTags)
+assert tags == ["droit", "mcp", "owasp", "rgpd"]
+print("Exercice 4 OK")
+
+# 5. Les id triés du meilleur score au moins bon
+scores : list[float] = sorted([x.get("score", 0) for x in cas], reverse=True)
+idListe : list[int]=[]
+i : int = 0
+while i < len(scores):
+    for c in cas:
+        if c.get("score", 0) == scores[i]:
+            idListe.append(c.get("id", 0))
+    i += 1
+classement = idListe
+assert classement == [1, 4, 5, 3, 2]
+print("Exercice 5 OK")

@@ -21,3 +21,8 @@
 - Bloqué : Exercice 4 et 5
 - Prochaine étape : terminer les exercices
 - Prochaine étape : fonctions, modules, exceptions
+
+## J5/100 - 04/12/2026
+- Fait : 5/5 exercices
+- Différence marquante avec C# : plus permissif sur la synthaxe. Attention à l'indentation.
+- Prochaine étape : fonctions, modules, exceptions
