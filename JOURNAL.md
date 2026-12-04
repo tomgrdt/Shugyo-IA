@@ -23,6 +23,7 @@
 - Prochaine étape : fonctions, modules, exceptions
 
 ## J5/100 - 04/12/2026
-- Fait : 5/5 exercices
+- Fait : 5/5 exercices "Types, listes et dictionnaires"
+- Fait : 3/3 exercices "Fonctions, modules, exceptions"
 - Différence marquante avec C# : plus permissif sur la synthaxe. Attention à l'indentation.
-- Prochaine étape : fonctions, modules, exceptions
+- Prochaine étape : classes et dataclasses
